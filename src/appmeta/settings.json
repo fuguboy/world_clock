@@ -1,0 +1,652 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "city_1": {
+      "type": "enum",
+      "label": "City 1",
+      "description": "Shown on the front when you dial to this slot",
+      "default": "SYD",
+      "options": [
+        {
+          "value": "UTC",
+          "label": "UTC"
+        },
+        {
+          "value": "LON",
+          "label": "London"
+        },
+        {
+          "value": "PAR",
+          "label": "Paris"
+        },
+        {
+          "value": "BER",
+          "label": "Berlin"
+        },
+        {
+          "value": "MAD",
+          "label": "Madrid"
+        },
+        {
+          "value": "ROM",
+          "label": "Rome"
+        },
+        {
+          "value": "ATH",
+          "label": "Athens"
+        },
+        {
+          "value": "HEL",
+          "label": "Helsinki"
+        },
+        {
+          "value": "MSK",
+          "label": "Moscow"
+        },
+        {
+          "value": "DXB",
+          "label": "Dubai"
+        },
+        {
+          "value": "MUM",
+          "label": "Mumbai"
+        },
+        {
+          "value": "KTM",
+          "label": "Kathmandu"
+        },
+        {
+          "value": "BKK",
+          "label": "Bangkok"
+        },
+        {
+          "value": "SIN",
+          "label": "Singapore"
+        },
+        {
+          "value": "SHA",
+          "label": "Shanghai"
+        },
+        {
+          "value": "PER",
+          "label": "Perth"
+        },
+        {
+          "value": "TYO",
+          "label": "Tokyo"
+        },
+        {
+          "value": "SEL",
+          "label": "Seoul"
+        },
+        {
+          "value": "SYD",
+          "label": "Sydney"
+        },
+        {
+          "value": "MEL",
+          "label": "Melbourne"
+        },
+        {
+          "value": "AKL",
+          "label": "Auckland"
+        },
+        {
+          "value": "HNL",
+          "label": "Honolulu"
+        },
+        {
+          "value": "ANC",
+          "label": "Anchorage"
+        },
+        {
+          "value": "LAX",
+          "label": "Los Angeles"
+        },
+        {
+          "value": "VAN",
+          "label": "Vancouver"
+        },
+        {
+          "value": "CHI",
+          "label": "Chicago"
+        },
+        {
+          "value": "MEX",
+          "label": "Mexico City"
+        },
+        {
+          "value": "NYC",
+          "label": "New York"
+        },
+        {
+          "value": "TOR",
+          "label": "Toronto"
+        },
+        {
+          "value": "SAO",
+          "label": "Sao Paulo"
+        }
+      ]
+    },
+    "city_2": {
+      "type": "enum",
+      "label": "City 2",
+      "description": "Shown on the front when you dial to this slot",
+      "default": "LON",
+      "options": [
+        {
+          "value": "UTC",
+          "label": "UTC"
+        },
+        {
+          "value": "LON",
+          "label": "London"
+        },
+        {
+          "value": "PAR",
+          "label": "Paris"
+        },
+        {
+          "value": "BER",
+          "label": "Berlin"
+        },
+        {
+          "value": "MAD",
+          "label": "Madrid"
+        },
+        {
+          "value": "ROM",
+          "label": "Rome"
+        },
+        {
+          "value": "ATH",
+          "label": "Athens"
+        },
+        {
+          "value": "HEL",
+          "label": "Helsinki"
+        },
+        {
+          "value": "MSK",
+          "label": "Moscow"
+        },
+        {
+          "value": "DXB",
+          "label": "Dubai"
+        },
+        {
+          "value": "MUM",
+          "label": "Mumbai"
+        },
+        {
+          "value": "KTM",
+          "label": "Kathmandu"
+        },
+        {
+          "value": "BKK",
+          "label": "Bangkok"
+        },
+        {
+          "value": "SIN",
+          "label": "Singapore"
+        },
+        {
+          "value": "SHA",
+          "label": "Shanghai"
+        },
+        {
+          "value": "PER",
+          "label": "Perth"
+        },
+        {
+          "value": "TYO",
+          "label": "Tokyo"
+        },
+        {
+          "value": "SEL",
+          "label": "Seoul"
+        },
+        {
+          "value": "SYD",
+          "label": "Sydney"
+        },
+        {
+          "value": "MEL",
+          "label": "Melbourne"
+        },
+        {
+          "value": "AKL",
+          "label": "Auckland"
+        },
+        {
+          "value": "HNL",
+          "label": "Honolulu"
+        },
+        {
+          "value": "ANC",
+          "label": "Anchorage"
+        },
+        {
+          "value": "LAX",
+          "label": "Los Angeles"
+        },
+        {
+          "value": "VAN",
+          "label": "Vancouver"
+        },
+        {
+          "value": "CHI",
+          "label": "Chicago"
+        },
+        {
+          "value": "MEX",
+          "label": "Mexico City"
+        },
+        {
+          "value": "NYC",
+          "label": "New York"
+        },
+        {
+          "value": "TOR",
+          "label": "Toronto"
+        },
+        {
+          "value": "SAO",
+          "label": "Sao Paulo"
+        }
+      ]
+    },
+    "city_3": {
+      "type": "enum",
+      "label": "City 3",
+      "description": "Shown on the front when you dial to this slot",
+      "default": "NYC",
+      "options": [
+        {
+          "value": "UTC",
+          "label": "UTC"
+        },
+        {
+          "value": "LON",
+          "label": "London"
+        },
+        {
+          "value": "PAR",
+          "label": "Paris"
+        },
+        {
+          "value": "BER",
+          "label": "Berlin"
+        },
+        {
+          "value": "MAD",
+          "label": "Madrid"
+        },
+        {
+          "value": "ROM",
+          "label": "Rome"
+        },
+        {
+          "value": "ATH",
+          "label": "Athens"
+        },
+        {
+          "value": "HEL",
+          "label": "Helsinki"
+        },
+        {
+          "value": "MSK",
+          "label": "Moscow"
+        },
+        {
+          "value": "DXB",
+          "label": "Dubai"
+        },
+        {
+          "value": "MUM",
+          "label": "Mumbai"
+        },
+        {
+          "value": "KTM",
+          "label": "Kathmandu"
+        },
+        {
+          "value": "BKK",
+          "label": "Bangkok"
+        },
+        {
+          "value": "SIN",
+          "label": "Singapore"
+        },
+        {
+          "value": "SHA",
+          "label": "Shanghai"
+        },
+        {
+          "value": "PER",
+          "label": "Perth"
+        },
+        {
+          "value": "TYO",
+          "label": "Tokyo"
+        },
+        {
+          "value": "SEL",
+          "label": "Seoul"
+        },
+        {
+          "value": "SYD",
+          "label": "Sydney"
+        },
+        {
+          "value": "MEL",
+          "label": "Melbourne"
+        },
+        {
+          "value": "AKL",
+          "label": "Auckland"
+        },
+        {
+          "value": "HNL",
+          "label": "Honolulu"
+        },
+        {
+          "value": "ANC",
+          "label": "Anchorage"
+        },
+        {
+          "value": "LAX",
+          "label": "Los Angeles"
+        },
+        {
+          "value": "VAN",
+          "label": "Vancouver"
+        },
+        {
+          "value": "CHI",
+          "label": "Chicago"
+        },
+        {
+          "value": "MEX",
+          "label": "Mexico City"
+        },
+        {
+          "value": "NYC",
+          "label": "New York"
+        },
+        {
+          "value": "TOR",
+          "label": "Toronto"
+        },
+        {
+          "value": "SAO",
+          "label": "Sao Paulo"
+        }
+      ]
+    },
+    "city_4": {
+      "type": "enum",
+      "label": "City 4",
+      "description": "Shown on the front when you dial to this slot",
+      "default": "TYO",
+      "options": [
+        {
+          "value": "UTC",
+          "label": "UTC"
+        },
+        {
+          "value": "LON",
+          "label": "London"
+        },
+        {
+          "value": "PAR",
+          "label": "Paris"
+        },
+        {
+          "value": "BER",
+          "label": "Berlin"
+        },
+        {
+          "value": "MAD",
+          "label": "Madrid"
+        },
+        {
+          "value": "ROM",
+          "label": "Rome"
+        },
+        {
+          "value": "ATH",
+          "label": "Athens"
+        },
+        {
+          "value": "HEL",
+          "label": "Helsinki"
+        },
+        {
+          "value": "MSK",
+          "label": "Moscow"
+        },
+        {
+          "value": "DXB",
+          "label": "Dubai"
+        },
+        {
+          "value": "MUM",
+          "label": "Mumbai"
+        },
+        {
+          "value": "KTM",
+          "label": "Kathmandu"
+        },
+        {
+          "value": "BKK",
+          "label": "Bangkok"
+        },
+        {
+          "value": "SIN",
+          "label": "Singapore"
+        },
+        {
+          "value": "SHA",
+          "label": "Shanghai"
+        },
+        {
+          "value": "PER",
+          "label": "Perth"
+        },
+        {
+          "value": "TYO",
+          "label": "Tokyo"
+        },
+        {
+          "value": "SEL",
+          "label": "Seoul"
+        },
+        {
+          "value": "SYD",
+          "label": "Sydney"
+        },
+        {
+          "value": "MEL",
+          "label": "Melbourne"
+        },
+        {
+          "value": "AKL",
+          "label": "Auckland"
+        },
+        {
+          "value": "HNL",
+          "label": "Honolulu"
+        },
+        {
+          "value": "ANC",
+          "label": "Anchorage"
+        },
+        {
+          "value": "LAX",
+          "label": "Los Angeles"
+        },
+        {
+          "value": "VAN",
+          "label": "Vancouver"
+        },
+        {
+          "value": "CHI",
+          "label": "Chicago"
+        },
+        {
+          "value": "MEX",
+          "label": "Mexico City"
+        },
+        {
+          "value": "NYC",
+          "label": "New York"
+        },
+        {
+          "value": "TOR",
+          "label": "Toronto"
+        },
+        {
+          "value": "SAO",
+          "label": "Sao Paulo"
+        }
+      ]
+    },
+    "home": {
+      "type": "enum",
+      "label": "Home city",
+      "description": "Times and dates on the bar are compared against this city",
+      "default": "SYD",
+      "options": [
+        {
+          "value": "UTC",
+          "label": "UTC"
+        },
+        {
+          "value": "LON",
+          "label": "London"
+        },
+        {
+          "value": "PAR",
+          "label": "Paris"
+        },
+        {
+          "value": "BER",
+          "label": "Berlin"
+        },
+        {
+          "value": "MAD",
+          "label": "Madrid"
+        },
+        {
+          "value": "ROM",
+          "label": "Rome"
+        },
+        {
+          "value": "ATH",
+          "label": "Athens"
+        },
+        {
+          "value": "HEL",
+          "label": "Helsinki"
+        },
+        {
+          "value": "MSK",
+          "label": "Moscow"
+        },
+        {
+          "value": "DXB",
+          "label": "Dubai"
+        },
+        {
+          "value": "MUM",
+          "label": "Mumbai"
+        },
+        {
+          "value": "KTM",
+          "label": "Kathmandu"
+        },
+        {
+          "value": "BKK",
+          "label": "Bangkok"
+        },
+        {
+          "value": "SIN",
+          "label": "Singapore"
+        },
+        {
+          "value": "SHA",
+          "label": "Shanghai"
+        },
+        {
+          "value": "PER",
+          "label": "Perth"
+        },
+        {
+          "value": "TYO",
+          "label": "Tokyo"
+        },
+        {
+          "value": "SEL",
+          "label": "Seoul"
+        },
+        {
+          "value": "SYD",
+          "label": "Sydney"
+        },
+        {
+          "value": "MEL",
+          "label": "Melbourne"
+        },
+        {
+          "value": "AKL",
+          "label": "Auckland"
+        },
+        {
+          "value": "HNL",
+          "label": "Honolulu"
+        },
+        {
+          "value": "ANC",
+          "label": "Anchorage"
+        },
+        {
+          "value": "LAX",
+          "label": "Los Angeles"
+        },
+        {
+          "value": "VAN",
+          "label": "Vancouver"
+        },
+        {
+          "value": "CHI",
+          "label": "Chicago"
+        },
+        {
+          "value": "MEX",
+          "label": "Mexico City"
+        },
+        {
+          "value": "NYC",
+          "label": "New York"
+        },
+        {
+          "value": "TOR",
+          "label": "Toronto"
+        },
+        {
+          "value": "SAO",
+          "label": "Sao Paulo"
+        }
+      ]
+    },
+    "use_24h": {
+      "type": "boolean",
+      "label": "24-hour clock",
+      "description": "Off shows 12-hour with AM/PM; OK toggles it too",
+      "default": true
+    }
+  }
+}
